@@ -112,3 +112,46 @@ svg {
   background-color: #7a1a1a;
   color: white;
 }
+
+.container-bio-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2em;
+}
+
+.bio-card {
+  color: black;
+  flex: 0 1 300px;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 1em;
+  border-radius: 0.5em;
+  background-color: var(--background-color);
+}
+
+.bio-card p {
+  margin: 0;
+}
+
+.bio-card-name {
+  text-align: center;
+}
+
+.bio-card-name h3 {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.bio-card-image img {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  margin: 0 auto;
+  aspect-ratio: 2/3;
+  border-radius: 5%;
+  object-fit: cover;
+}
