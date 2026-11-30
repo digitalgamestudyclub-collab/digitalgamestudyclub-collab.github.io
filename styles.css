@@ -155,3 +155,16 @@ svg {
   border-radius: 5%;
   object-fit: cover;
 }
+
+.bio-card-stat p {
+  font-weight: bold;
+  font-size: 1.125em;
+  text-align: center;
+}
+
+.bio-card-description p {
+  text-align: center;
+  font-size: 1em;
+  line-height: 1.5;
+  padding-bottom: 4px;
+}
