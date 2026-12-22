@@ -120,7 +120,6 @@ svg {
   gap: 2em;
 }
 
-/* Shared card look (members + slides) */
 .bio-card,
 .slide-card {
   color: black;
@@ -235,7 +234,6 @@ svg {
   white-space: nowrap;
 }
 
-/* Activities / 活動内容 */
 .activity-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
@@ -261,7 +259,6 @@ svg {
   line-height: 1.6;
 }
 
-/* Appeal list / 魅力 */
 .appeal-list {
   padding-left: 1.25em;
   line-height: 1.8;
@@ -271,7 +268,6 @@ svg {
   color: var(--waseda-color);
 }
 
-/* FAQ / よくある質問 */
 .faq-item + .faq-item {
   margin-top: 1em;
 }
