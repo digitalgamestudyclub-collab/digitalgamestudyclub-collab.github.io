@@ -120,7 +120,6 @@ svg {
   gap: 2em;
 }
 
-/* Shared card look (members + slides) */
 .bio-card,
 .slide-card {
   color: black;
@@ -233,4 +232,52 @@ svg {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 1.5em;
+}
+
+.activity-card,
+.faq-item {
+  color: black;
+  padding: 1em 1.25em;
+  border-radius: 0.5em;
+  background-color: var(--background-color);
+}
+
+.activity-card h3 {
+  margin: 0 0 0.5em;
+  font-size: 1.25em;
+  color: var(--waseda-color);
+}
+
+.activity-card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.appeal-list {
+  padding-left: 1.25em;
+  line-height: 1.8;
+}
+
+.appeal-list li::marker {
+  color: var(--waseda-color);
+}
+
+.faq-item + .faq-item {
+  margin-top: 1em;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.faq-item p {
+  margin: 0.75em 0 0;
+  line-height: 1.6;
 }
