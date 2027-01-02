@@ -1,0 +1,288 @@
+:root {
+  --waseda-color: #9b2121;
+  --text-color: #000000;
+  --background-color: #f2f0f0;
+  color-scheme: light dark;
+}
+
+@font-face {
+  /* Note: Japanese font / これは日本語のフォント */
+  font-family: "Kosugi Maru";
+  src: url("assets/fonts/Kosugi_Maru/KosugiMaru-Regular.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("assets/fonts/Inter-4.1/web/InterVariable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font: 1em Inter, "Kosugi Maru", sans-serif;
+  scroll-behavior: smooth;
+}
+
+img,
+svg {
+  vertical-align: middle;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #9b212191;
+  text-shadow: none;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-inline: 1em;
+}
+
+.type-article .container > p {
+  line-height: 1.7;
+}
+
+.header-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 60vh;
+  background:
+    linear-gradient(to top, rgb(0 0 0 / 0.7), rgb(0 0 0 / 0.15)),
+    url('assets/images/早稲田大学_西早稲田キャンパス_(Nishi-Waseda_Campus)_-_panoramio.jpg') center 40% / cover no-repeat;
+  color: var(--background-color);
+}
+
+.header-hero-content {
+  width: 100%;
+  padding-block: 3em;
+}
+
+.header-hero-title {
+  margin: 0 0 0.25em;
+  font-size: clamp(1.75em, 5vw, 3em);
+}
+
+.header-hero-text {
+  margin: 0;
+  font-size: 1.125em;
+  line-height: 1.7;
+}
+
+/* Photo credit (CC BY 3.0) / 写真のクレジット */
+.header-hero-credit {
+  position: absolute;
+  right: 1em;
+  bottom: 0.75em;
+  margin: 0;
+  font-size: 0.75em;
+  opacity: 0.8;
+}
+
+.header-hero-credit a {
+  color: inherit;
+}
+
+.header-hero-button-container {
+  margin-top: 1.5em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.sms-button {
+  display: inline-block;
+  padding: 0.5em 1em;
+  border-radius: 0.25em;
+  background-color: var(--waseda-color);
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.sms-button:hover {
+  background-color: #7a1a1a;
+  color: white;
+}
+
+.container-bio-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2em;
+}
+
+.bio-card,
+.slide-card {
+  color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 1em;
+  border-radius: 0.5em;
+  background-color: var(--background-color);
+}
+
+.bio-card {
+  flex: 0 1 300px;
+  max-width: 380px;
+}
+
+.bio-card p,
+.slide-card p {
+  margin: 0;
+}
+
+.bio-card-name {
+  text-align: center;
+}
+
+.bio-card-name h3 {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.bio-card-image img {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  margin: 0 auto;
+  aspect-ratio: 2/3;
+  border-radius: 5%;
+  object-fit: cover;
+}
+
+.bio-card-stat p {
+  font-weight: bold;
+  font-size: 1.125em;
+  text-align: center;
+}
+
+.bio-card-description p {
+  text-align: center;
+  font-size: 1em;
+  line-height: 1.5;
+  padding-bottom: 4px;
+}
+
+.container-slide-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 2em;
+}
+
+.slide-card {
+  position: relative;
+  text-align: center;
+}
+
+.slide-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain; 
+  border-radius: 0.25em;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.1); 
+}
+
+.slide-card h3 {
+  margin: 0;
+  font-size: 1.25em;
+}
+
+.slide-card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.slide-card a:hover {
+  text-decoration: underline;
+}
+
+.slide-card a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 0.5em;
+}
+
+.slide-card a:focus-visible {
+  outline: none;
+}
+
+.slide-card a:focus-visible::after {
+  outline: 3px solid var(--waseda-color);
+  outline-offset: -6px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 1.5em;
+}
+
+.activity-card,
+.faq-item {
+  color: black;
+  padding: 1em 1.25em;
+  border-radius: 0.5em;
+  background-color: var(--background-color);
+}
+
+.activity-card h3 {
+  margin: 0 0 0.5em;
+  font-size: 1.25em;
+  color: var(--waseda-color);
+}
+
+.activity-card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.appeal-list {
+  padding-left: 1.25em;
+  line-height: 1.8;
+}
+
+.appeal-list li::marker {
+  color: light-dark(var(--waseda-color), #e57373);
+}
+
+.faq-item + .faq-item {
+  margin-top: 1em;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.faq-item p {
+  margin: 0.75em 0 0;
+  line-height: 1.6;
+}
