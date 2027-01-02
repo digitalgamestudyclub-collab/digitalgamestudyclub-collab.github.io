@@ -8,7 +8,7 @@
 @font-face {
   /* Note: Japanese font / これは日本語のフォント */
   font-family: "Kosugi Maru";
-  src: url("assets/fonts/Kosugi_Maru/KosugiMaru-Regular.ttf") format("truetype");
+  src: url("assets/fonts/Kosugi_Maru/KosugiMaru-Regular.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
     font-family: Inter;
-    src: url("assets/fonts/Inter-4.1/Inter-Regular.ttf") format("truetype");
+    src: url("assets/fonts/Inter-4.1/web/InterVariable.woff2") format("woff2");
     font-weight: 100 900;
     font-style: normal;
     font-display: swap;
@@ -26,7 +26,7 @@ html,
 body {
   margin: 0;
   padding: 0;
-  font: 1em Kosugi Maru, Inter, sans-serif;
+  font: 1em Inter, "Kosugi Maru", sans-serif;
   scroll-behavior: smooth;
 }
 
@@ -48,6 +48,10 @@ svg {
   max-width: 1240px;
   margin: 0 auto;
   padding-inline: 1em;
+}
+
+.type-article .container > p {
+  line-height: 1.7;
 }
 
 .header-hero {
@@ -74,6 +78,7 @@ svg {
 .header-hero-text {
   margin: 0;
   font-size: 1.125em;
+  line-height: 1.7;
 }
 
 /* Photo credit (CC BY 3.0) / 写真のクレジット */
@@ -265,7 +270,7 @@ svg {
 }
 
 .appeal-list li::marker {
-  color: var(--waseda-color);
+  color: light-dark(var(--waseda-color), #e57373);
 }
 
 .faq-item + .faq-item {

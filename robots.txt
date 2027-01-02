@@ -6,6 +6,14 @@ User-agent: Applebot
 User-agent: YandexBot
 Disallow:
 
+# Link previews / リンクのプレビュー
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: Discordbot
+User-agent: Slackbot
+User-agent: LinkedInBot
+Disallow:
+
 # Everyone else (AI crawlers, scrapers, etc.) / その他すべて
 User-agent: *
 Disallow: /
